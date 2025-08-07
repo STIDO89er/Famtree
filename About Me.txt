@@ -1,0 +1,3 @@
+FAmily Tree is a basic software in its development stage, its importance is that it collects data from the family tree, show the locations of members, and while putting the mouse on a country it shows a list of some residents. needs to be developed by collecting more data, and improving the UIX
+
+The libraries that are needed are Pandas, Plotly, and Maybe another if requested, there is no complications

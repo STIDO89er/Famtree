@@ -1,0 +1,197 @@
+{
+    "M Sat\u00e9h Almalazi": {
+        "first_name": "M Sat\u00e9h",
+        "last_name": "Almalazi",
+        "birthdate": "1989-06-02",
+        "father": "Wahid Almalazi",
+        "mother": "Hiba Hamada",
+        "spouse": null,
+        "children": [],
+        "last_location": "Switzerland, Geneva",
+        "contact_number": "+41797821103",
+        "death_date": null,
+        "is_alive": true
+    },
+    "Souad Almalazi": {
+        "first_name": "Souad",
+        "last_name": "Almalazi",
+        "birthdate": "1990-07-03",
+        "father": "Wahid Almalazi",
+        "mother": "Hiba Hamada",
+        "spouse": "Mohammad Akkad",
+        "children": [
+            "Khaled Akkad",
+            "Sam Akkad"
+        ],
+        "last_location": "Egypt, Cairo",
+        "contact_number": "+201202433692",
+        "death_date": null,
+        "is_alive": true
+    },
+    "Jawad Almalazi": {
+        "first_name": "Jawad",
+        "last_name": "Almalazi",
+        "birthdate": "1999-01-30",
+        "father": "Wahid Almalazi",
+        "mother": "Hiba Hamada",
+        "spouse": null,
+        "children": [],
+        "last_location": "Germany, Berlin",
+        "contact_number": "+491734207395",
+        "death_date": null,
+        "is_alive": true
+    },
+    "Wahid Almalazi": {
+        "first_name": "Wahid",
+        "last_name": "Almalazi",
+        "birthdate": "1964-02-08",
+        "father": "M Sate Almalazi Sr.",
+        "mother": "Souad Khekhia",
+        "spouse": "Hiba Hamada",
+        "children": [
+            "M Sat\u00e9h Almalazi",
+            "Souad Almalazi",
+            "Jawad ALmalazi"
+        ],
+        "last_location": "Syria, Aleppo",
+        "contact_number": null,
+        "death_date": "2020-05-11",
+        "is_alive": false
+    },
+    "Hiba Hamada": {
+        "first_name": "Hiba",
+        "last_name": "Hamada",
+        "birthdate": "1971-11-11",
+        "father": "Mohamad Hamada",
+        "mother": "Aida Najjar",
+        "spouse": "Wahid Almalazi",
+        "children": [
+            "M Sat\u00e9h Almalazi",
+            "Souad Almalazi",
+            "Jawad Almalazi"
+        ],
+        "last_location": "Syria, Latakkia",
+        "contact_number": "+963933858500",
+        "death_date": null,
+        "is_alive": true
+    },
+    "Hassan Hamada": {
+        "first_name": "Hassan",
+        "last_name": "Hamada",
+        "birthdate": "1959-05-29",
+        "father": "Mohammad Hamada",
+        "mother": "Aida Najjar",
+        "spouse": "Wafaa Alhabra",
+        "children": [
+            "Mohammad Hamada",
+            "Mouhannad Hamada",
+            "Ahmad Hamada",
+            "Sana Hamada",
+            "Omar Hamada",
+            "Ali Hamada"
+        ],
+        "last_location": "Kingdom of Saudi Arabia, Riadh",
+        "contact_number": "+97333479018",
+        "death_date": null,
+        "is_alive": true
+    },
+    "Abdel Aziz Hamada": {
+        "first_name": "Abdel Aziz",
+        "last_name": "Hamada",
+        "birthdate": "1967-12-25",
+        "father": "Mohamad Hamada",
+        "mother": "Aida Najjar",
+        "spouse": "Karima Bin Boueh",
+        "children": [
+            "Mohamad Hamada",
+            "Adam Hamada"
+        ],
+        "last_location": "Marocco, Marrakesh",
+        "contact_number": "+393494991879",
+        "death_date": null,
+        "is_alive": true
+    },
+    "Rima Hamada": {
+        "first_name": "Rima",
+        "last_name": "Hamada",
+        "birthdate": "1964-02-18",
+        "father": "Mohamad Hamada",
+        "mother": "Aida Najjar",
+        "spouse": null,
+        "children": [
+            "Tarek Taj al Din",
+            "Joudi Taj al Din"
+        ],
+        "last_location": "United Arab Emirates, Dubai",
+        "contact_number": "+971561301903",
+        "death_date": null,
+        "is_alive": true
+    },
+    "Khouloud Kekhia": {
+        "first_name": "Khouloud",
+        "last_name": "Kekhia",
+        "birthdate": "1951-05-06",
+        "father": "Talaat Kekhia",
+        "mother": "Hannouf Hanano",
+        "spouse": "M Sateh Almalazi Sr.",
+        "children": [
+            "Omar Almalazi",
+            "Alia Almalazi",
+            "Manaf Almalazi",
+            "Hadia Almalazi",
+            "Alia Almalazi Almalazi"
+        ],
+        "last_location": "Syria, Aleppo",
+        "contact_number": "+963933262015",
+        "death_date": null,
+        "is_alive": true
+    },
+    "Alia Almalazi Almalazi": {
+        "first_name": "Alia Almalazi",
+        "last_name": "Almalazi",
+        "birthdate": "1977-08-29",
+        "father": "M Sate Almalazi Sr.",
+        "mother": "Khouloud Kekhia",
+        "spouse": null,
+        "children": [
+            "Salma Sleibi",
+            "Yasmin Sleibi",
+            "Zein Sleibi"
+        ],
+        "last_location": "Syria, Latakkia",
+        "contact_number": "+963944554488",
+        "death_date": null,
+        "is_alive": true
+    },
+    "Manaf Almalazi": {
+        "first_name": "Manaf",
+        "last_name": "Almalazi",
+        "birthdate": "1984-09-24",
+        "father": "M Sate Almalazi Sr.",
+        "mother": "Khouloud Kekhia",
+        "spouse": "Rana Zein al Din",
+        "children": [
+            "Maya Almalazi",
+            "Leila Almalazi"
+        ],
+        "last_location": "United States of America, Texas",
+        "contact_number": "+14168192485",
+        "death_date": null,
+        "is_alive": true
+    },
+    "Omar Almalazi": {
+        "first_name": "Omar",
+        "last_name": "Almalazi",
+        "birthdate": "1975-10-08",
+        "father": "M Sate Almalazi Sr.",
+        "mother": "Kouloud Kekhia",
+        "spouse": null,
+        "children": [
+            "Daniel Almalazi"
+        ],
+        "last_location": "United Kingdom, London",
+        "contact_number": "",
+        "death_date": null,
+        "is_alive": true
+    }
+}
